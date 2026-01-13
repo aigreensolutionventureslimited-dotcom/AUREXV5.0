@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREX CAPITAL | Global Institutional Crypto Brokerage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #05070a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(90deg, #D4AF37 0%, #F2D06B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-gold {
+            background: linear-gradient(90deg, #D4AF37 0%, #F2D06B 100%);
+            transition: transform 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .glass-nav {
+            background: rgba(5, 7, 10, 0.8);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(5, 7, 10, 0.7), rgba(5, 7, 10, 0.9)), 
+                        url('https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="glass-nav fixed w-full z-50 px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <div class="w-10 h-10 bg-gradient-to-tr from-yellow-600 to-yellow-300 rounded-lg flex items-center justify-center font-bold text-black text-xl italic">A</div>
+            <span class="text-2xl font-bold tracking-tighter">AUREX <span class="font-light text-gray-400">CAPITAL</span></span>
+        </div>
+        <div class="hidden md:flex space-x-8 items-center text-sm font-medium uppercase tracking-widest">
+			<a href="#market-strip" class="hover:text-yellow-500 transition">Market</a>
+    
+			<a href="guide.html" class="hover:text-yellow-500 transition">Investment Guide</a>
+			<a href="recovery.html" class="hover:text-yellow-500 transition">Recovery</a>
+    
+			<a href="login.html" class="border border-yellow-600 px-6 py-2 rounded-full hover:bg-yellow-600 hover:text-black transition">Client Portal</a>
+	</div>
+    </nav>
+
+    <header class="hero-bg min-h-screen flex items-center justify-center text-center px-4">
+        <div data-aos="fade-up" data-aos-duration="1000">
+            <span class="inline-block py-1 px-4 rounded-full border border-yellow-600 text-yellow-500 text-xs font-bold mb-6 tracking-widest">ESTABLISHED 2013</span>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">Elite Digital Asset <br><span class="gold-gradient">Wealth Management</span></h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10">Experience over a decade of security, precision, and market-leading returns. Secure your future with the world's most trusted brokerage.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                
+					<a href="signup.html" class="btn-gold text-black font-bold px-10 py-4 rounded-full text-lg inline-block">Open Account</a>
+																											
+
+                <button class="bg-white/10 hover:bg-white/20 px-10 py-4 rounded-full text-lg font-bold backdrop-blur-md transition">View Market Live</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-yellow-600 py-3 overflow-hidden whitespace-nowrap">
+        <div class="flex space-x-12 animate-marquee font-bold text-black uppercase text-sm">
+            <span>BTC/USD: $94,231.50 (+2.4%)</span>
+            <span>ETH/USD: $2,456.10 (-1.1%)</span>
+            <span>SOL/USD: $145.20 (+5.6%)</span>
+            <span>BNB/USD: $590.12 (+0.8%)</span>
+            <span>AUREX INDEX: $12,450.00 (+12.5%)</span>
+            <span>BTC/USD: $94,231.50 (+2.4%)</span>
+            <span>ETH/USD: $2,456.10 (-1.1%)</span>
+        </div>
+    </div>
+
+    <section class="py-24 px-6 md:px-20">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-4xl font-bold mb-6">Designed for <span class="gold-gradient">Sophisticated Investors</span></h2>
+                <p class="text-gray-400 mb-8 leading-relaxed">Since 2013, Aurex Capital has bridged the gap between traditional finance and the crypto frontier. Our platform provides high-net-worth individuals and retail investors the tools to scale their portfolios with institutional-grade security.</p>
+                <ul class="space-y-4">
+                    <li class="flex items-center space-x-3">
+                        <i class="fas fa-check-circle text-yellow-500"></i>
+                        <span>Military-Grade Cold Storage Encryption</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fas fa-check-circle text-yellow-500"></i>
+                        <span>24/7 Priority Concierge Support</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fas fa-check-circle text-yellow-500"></i>
+                        <span>P2P Trading with 0% Escrow Fees</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="relative" data-aos="zoom-in">
+                <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800" alt="Investor" class="rounded-2xl shadow-2xl grayscale hover:grayscale-0 transition duration-700">
+                <div class="absolute -bottom-6 -left-6 bg-yellow-600 p-6 rounded-xl text-black font-bold">
+                    <p class="text-3xl">12k+</p>
+                    <p class="text-xs uppercase">Active Global Investors</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-[#0a0d12] px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="p-8 bg-white/5 border border-white/10 rounded-2xl hover:border-yellow-600 transition group" data-aos="fade-up">
+                <i class="fas fa-book-open text-3xl text-yellow-500 mb-6"></i>
+
+                <h3 class="text-xl font-bold mb-4">Investment Guide</h3>
+                <p class="text-gray-400 text-sm mb-6">New to crypto? Download our 2026 Strategy Guide to understand market cycles and risk management.</p>
+                <a href="#" class="text-yellow-500 font-bold group-hover:underline">Read More →</a>
+            </div>
+            <div class="p-8 bg-white/5 border border-white/10 rounded-2xl hover:border-yellow-600 transition group" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-shield-virus text-3xl text-yellow-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Coin Recovery</h3>
+                <p class="text-gray-400 text-sm mb-6">Lost access to your digital assets? Our specialized team helps recover misplaced tokens across 20+ blockchains.</p>
+                <a href="#" class="text-yellow-500 font-bold group-hover:underline">Submit Ticket →</a>
+            </div>
+            <div class="p-8 bg-white/5 border border-white/10 rounded-2xl hover:border-yellow-600 transition group" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-vault text-3xl text-yellow-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Fixed Deposits</h3>
+                <p class="text-gray-400 text-sm mb-6">Earn up to 14% APY on stablecoins with our institutional liquidity pools. Fixed terms starting from 3 months.</p>
+                <a href="#" class="text-yellow-500 font-bold group-hover:underline">Check Rates →</a>
+            </div>
+        </div>
+    </section>
+	
+	<section id="plans" class="py-24 px-6 md:px-20 bg-[#05070a]">
+    <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-4xl font-bold mb-4">Tailored <span class="gold-gradient">Investment Plans</span></h2>
+        <p class="text-gray-400 max-w-2xl mx-auto">Choose a plan that aligns with your financial goals. Our institutional-grade algorithms work 24/7 to maximize your returns.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        
+        <div class="p-8 rounded-3xl border border-white/10 bg-white/5 flex flex-col hover:border-yellow-600 transition duration-500" data-aos="fade-right">
+            <h3 class="text-xl font-bold mb-2">Starter Plan</h3>
+            <div class="mb-6">
+                <span class="text-4xl font-extrabold gold-text">$1,000</span>
+                <span class="text-gray-500">Minimum</span>
+            </div>
+            <ul class="space-y-4 mb-10 flex-1 text-sm text-gray-300">
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> 10% Weekly ROI</li>
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> 24/7 Standard Support</li>
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> Basic Market Analytics</li>
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> Secure Wallet Integration</li>
+            </ul>
+            	<a href="payment.html" class="w-full py-3 rounded-full border border-yellow-600 text-center font-bold hover:bg-yellow-600 hover:text-black transition">Get Started</a>
+	   </div>
+		
+
+        <div class="p-8 rounded-3xl border-2 border-yellow-600 bg-yellow-600/5 flex flex-col relative transform scale-105 shadow-2xl shadow-yellow-600/10" data-aos="fade-up">
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-600 text-black text-[10px] font-bold px-4 py-1 rounded-full uppercase tracking-widest">Most Popular</div>
+            <h3 class="text-xl font-bold mb-2">Professional</h3>
+            <div class="mb-6">
+                <span class="text-4xl font-extrabold gold-text">$5,000</span>
+                <span class="text-gray-500">Minimum</span>
+            </div>
+            <ul class="space-y-4 mb-10 flex-1 text-sm text-gray-300">
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> 22% Weekly ROI</li>
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> Priority Concierge Support</li>
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> Dedicated Account Manager</li>
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> Advanced Trading Signals</li>
+            </ul>
+            <a href="payment.html" class="w-full py-3 rounded-full btn-gold text-black text-center font-bold transition">Invest Now</a>
+        </div>
+
+        <div class="p-8 rounded-3xl border border-white/10 bg-white/5 flex flex-col hover:border-yellow-600 transition duration-500" data-aos="fade-left">
+            <h3 class="text-xl font-bold mb-2">Institutional</h3>
+            <div class="mb-6">
+                <span class="text-4xl font-extrabold gold-text">$10,000</span>
+                <span class="text-gray-500">Minimum</span>
+				
+            </div>
+            <ul class="space-y-4 mb-10 flex-1 text-sm text-gray-300">
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> 35% Weekly ROI</li>
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> 24/7 VIP Elite Support</li>
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> Direct API Access</li>
+                <li><i class="fas fa-check text-yellow-500 mr-2"></i> Custom Portfolio Management</li>
+            </ul>
+            <a href="payment.html" class="w-full py-3 rounded-full border border-yellow-600 text-center font-bold hover:bg-yellow-600 hover:text-black transition">Choose VIP</a>
+        </div>
+
+    </div>
+</section>
+
+    <section class="py-24 text-center px-6">
+        <h2 class="text-3xl font-bold mb-12">Trusted by the Best</h2>
+        <div class="max-w-4xl mx-auto italic text-gray-300 text-xl leading-relaxed">
+            "Aurex Capital has been my cornerstone for crypto investments since their inception in 2013. Their transparency and P2P system are second to none."
+            <div class="mt-6 not-italic font-bold text-yellow-500">— Jonathan V., Senior Fund Manager</div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 border-t border-white/10">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+            <div>
+                <span class="text-xl font-bold tracking-tighter">AUREX CAPITAL</span>
+                <p class="text-gray-500 text-xs mt-2">© 2013-2026 Institutional Digital Assets. UK Registered.</p>
+            </div>
+            <div class="flex space-x-6 text-2xl">
+                <a href="#" class="hover:text-yellow-500 transition"><i class="fab fa-telegram"></i></a>
+                <a href="#" class="hover:text-yellow-500 transition"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" class="hover:text-yellow-500 transition"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="hover:text-yellow-500 transition"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+        
+        // Simple Marquee Animation via JS
+        const marquee = document.querySelector('.animate-marquee');
+        let pos = 0;
+        function scroll() {
+            pos--;
+            if (pos < -500) pos = 0;
+            marquee.style.transform = `translateX(${pos}px)`;
+            requestAnimationFrame(scroll);
+        }
+        scroll();
+    </script>
+</body>
+</html>
